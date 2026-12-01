@@ -50,6 +50,15 @@ export default function Home() {
       <Link href="/week-9" className="text-base text-blue-300">
         Go to week 9
       </Link>
+
+      <br />
+
+      <Link href="/week-10" className="text-base text-blue-300">
+        Go to week 10
+      </Link>
+
+      <br />
+
     </main>
   );
 }
